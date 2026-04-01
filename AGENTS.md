@@ -66,3 +66,10 @@ src/shared/     Shared types
 
 Use the `dev-browser` skill for testing web UI changes. Headless browser
 automation with Playwright. Start server, take screenshots, verify DOM state.
+
+## Memory System
+
+Rolling conversation notes for continuity across sessions.
+
+- **Daily notes:** `memory/recent/YYYY-MM-DD.md` — session logs and decisions
+- Use `memory_search` for cross-repo discovery when needed
